@@ -1,0 +1,12 @@
+<% content_for :title, "Editing post" %>
+
+<h1>Editing post</h1>
+
+<%= render "form", post: @post %>
+
+<br>
+
+<div>
+  <%= link_to "Mostre este livro", @post %> |
+  <%= link_to "Volte aos livros", posts_path %>
+</div>
